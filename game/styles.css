@@ -1,0 +1,52 @@
+/* Emberwind Courier — page chrome around the canvas.
+   The game itself is drawn entirely on the canvas; this sheet only
+   seats it on a deep dusk-blue page and keeps it crisp at any size. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background:
+    radial-gradient(1200px 620px at 50% -8%, #33507c 0%, rgba(51, 80, 124, 0) 62%),
+    linear-gradient(180deg, #16233c 0%, #0d1626 70%, #0a111f 100%);
+  color: #e8eef5;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+.stage {
+  margin: 0 auto;
+  padding: 0 0 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+canvas#sky {
+  width: min(1280px, 100vw, 160vh);
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 217, 138, 0.35);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 6px rgba(13, 20, 32, 0.35);
+  background: #2e4a7a;
+  cursor: crosshair;
+}
+
+.hint {
+  margin: 0;
+  max-width: 980px;
+  text-align: center;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: #b9c9da;
+}
+
+.hint b { color: #ffd98a; font-weight: 700; }
+
+@media (max-width: 720px) {
+  .stage { padding: 10px 8px 14px; }
+  .hint { font-size: 13px; }
+}
